@@ -1,0 +1,21 @@
+# Flutter and Dart generated files
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+android/.gradle/
+.flutter-plugins
+.flutter-plugins-dependencies
+android/local.properties
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# IDE files
+.idea/
+*.iml
+
+# Local recovery snapshots
+_backup_flutter344_signage/
+_original_snapshot/
+_reverted_snapshot/
